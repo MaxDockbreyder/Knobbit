@@ -33,7 +33,7 @@ The 3D-printed case holds two keys at the front and a large knob at the back. [D
 | 1 | KY-040 rotary encoder module | Only the push switch and ground are used. |
 | 2 | Mechanical keyboard switches | Two-pin, normally open, unpolarized. |
 | 1 | Momentary push button | Normally open, dedicated to Reset. |
-| 1 | 3D-printed case | [Download the case files](#3d-printed-case). |
+| 1 | 3D-printed case | [Download the case files](https://www.printables.com/model/1969797-knobbit-usb-media-controller-for-spotify-more) |
 | 1 | USB data cable | Match the connector on your Pro Micro. |
 | As needed | Hookup wire | Four signal connections and one shared ground bridge. |
 
